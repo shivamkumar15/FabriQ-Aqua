@@ -5,10 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aqua — Laundry & Dry Cleaning</title>
 <meta name="description" content="Aqua picks up, cleans, and returns your laundry in 24 hours. Wash & fold, dry cleaning, and ironing.">
-<meta name="theme-color" content="#111725">
+<meta name="theme-color" content="#17453b">
 <link rel="icon" href="assets/img/logo-mark.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -45,7 +48,10 @@
         <li>Gentle on every fabric</li>
       </ul>
     </div>
-    <img class="hero-img" src="assets/img/hero-basket.webp" alt="Laundry basket full of clothes" width="1040" height="1040" fetchpriority="high">
+    <figure class="hero-media">
+      <img class="hero-img" src="assets/img/svc-dryclean.webp" alt="Freshly pressed shirts on hangers" width="800" height="600" fetchpriority="high">
+      <figcaption class="hero-card"><strong>24 hours</strong><span>door to door</span></figcaption>
+    </figure>
   </section>
 
   <section id="services" class="section">
@@ -53,19 +59,19 @@
     <h2>Everything your wardrobe needs</h2>
     <div class="cards">
       <article class="card">
-        <img src="assets/img/svc-fold.webp" alt="Freshly folded clothes" width="800" height="600" loading="lazy">
+        <img src="assets/img/svc-fold.webp" alt="Freshly folded clothes" loading="lazy">
         <h3>Wash &amp; Fold</h3>
         <p>Everyday laundry washed, dried, and neatly folded — back in 24 hours.</p>
         <p class="price">from ₹60 / kg</p>
       </article>
       <article class="card">
-        <img src="assets/img/svc-dryclean.webp" alt="Shirts on hangers after dry cleaning" width="800" height="600" loading="lazy">
+        <img src="assets/img/cta-shirts.webp" alt="Crisp white shirts after dry cleaning" loading="lazy">
         <h3>Dry Cleaning</h3>
         <p>Suits, dresses, and delicate fabrics cleaned by specialists, stain care included.</p>
         <p class="price">from ₹120 / item</p>
       </article>
       <article class="card">
-        <img src="assets/img/svc-iron.webp" alt="Iron resting on a shirt" width="800" height="600" loading="lazy">
+        <img src="assets/img/svc-iron.webp" alt="Iron resting on a shirt" loading="lazy">
         <h3>Iron &amp; Press</h3>
         <p>Crisp, crease-free finishing that keeps shirts and trousers office-ready.</p>
         <p class="price">from ₹30 / item</p>
@@ -112,8 +118,13 @@
   </section>
 
   <section id="book" class="section">
-    <p class="eyebrow">Book a pickup</p>
-    <h2>Schedule in under a minute</h2>
+    <div class="book-grid">
+    <aside class="book-aside">
+      <p class="eyebrow">Book a pickup</p>
+      <h2>Schedule in under a minute</h2>
+      <p>Collected from your door and returned within 24 hours. Prefer to talk? We are open daily, 8am&ndash;9pm.</p>
+      <p class="book-contact"><a href="tel:+919876543210">+91 98765 43210</a></p>
+    </aside>
     <form id="booking-form" novalidate>
       <label>Name <input name="name" required autocomplete="name"></label>
       <label>Phone <input name="phone" type="tel" required autocomplete="tel"></label>
@@ -131,10 +142,11 @@
       <button class="btn wide" type="submit">Confirm pickup</button>
       <p class="form-msg wide" id="form-msg" role="status"></p>
     </form>
+    </div>
   </section>
 
   <section class="cta">
-    <img src="assets/img/cta-shirts.webp" alt="" width="1920" height="1080" loading="lazy">
+    <img src="assets/img/hero-basket.webp" alt="" width="1040" height="1040" loading="lazy">
     <div class="cta-text">
       <h2>Your next load is 24 hours from done.</h2>
       <a class="btn" href="#book">Book a pickup</a>

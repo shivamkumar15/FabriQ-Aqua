@@ -3,8 +3,8 @@
   "short_name": "Aqua",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#111725",
-  "theme_color": "#111725",
+  "background_color": "#17453b",
+  "theme_color": "#17453b",
   "icons": [
     { "src": "icon-144.png", "sizes": "144x144", "type": "image/png" },
     { "src": "icon-152.png", "sizes": "152x152", "type": "image/png" },

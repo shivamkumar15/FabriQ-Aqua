@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aqua — Laundry & Dry Cleaning</title>
+<meta name="description" content="Aqua picks up, cleans, and returns your laundry in 24 hours. Wash & fold, dry cleaning, and ironing.">
+<meta name="theme-color" content="#111725">
+<link rel="icon" href="assets/img/logo-mark.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="#" aria-label="Aqua home">
+    <img src="assets/img/logo-mark.png" alt="" width="168" height="168">
+    <span>Aqua</span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">☰</button>
+  <nav id="site-nav" class="site-nav" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#care">Garment care</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#how">How it works</a>
+    <a class="btn btn-small" href="#book">Book pickup</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Laundry &amp; dry cleaning</p>
+      <h1>Clean clothes, <span>zero effort.</span></h1>
+      <p class="lede">We pick up your laundry, clean it with care, and bring it back fresh in 24 hours — washed, folded, pressed, and ready to wear.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#book">Book a pickup</a>
+        <a class="btn btn-ghost" href="#pricing">See pricing</a>
+      </div>
+      <ul class="hero-points">
+        <li>24-hour turnaround</li>
+        <li>Free pickup &amp; delivery</li>
+        <li>Gentle on every fabric</li>
+      </ul>
+    </div>
+    <img class="hero-img" src="assets/img/hero-basket.webp" alt="Laundry basket full of clothes" width="1040" height="1040" fetchpriority="high">
+  </section>
+
+  <section id="services" class="section">
+    <p class="eyebrow">Services</p>
+    <h2>Everything your wardrobe needs</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="assets/img/svc-fold.webp" alt="Freshly folded clothes" width="800" height="600" loading="lazy">
+        <h3>Wash &amp; Fold</h3>
+        <p>Everyday laundry washed, dried, and neatly folded — back in 24 hours.</p>
+        <p class="price">from ₹60 / kg</p>
+      </article>
+      <article class="card">
+        <img src="assets/img/svc-dryclean.webp" alt="Shirts on hangers after dry cleaning" width="800" height="600" loading="lazy">
+        <h3>Dry Cleaning</h3>
+        <p>Suits, dresses, and delicate fabrics cleaned by specialists, stain care included.</p>
+        <p class="price">from ₹120 / item</p>
+      </article>
+      <article class="card">
+        <img src="assets/img/svc-iron.webp" alt="Iron resting on a shirt" width="800" height="600" loading="lazy">
+        <h3>Iron &amp; Press</h3>
+        <p>Crisp, crease-free finishing that keeps shirts and trousers office-ready.</p>
+        <p class="price">from ₹30 / item</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="care" class="section split">
+    <img src="assets/img/care-knits.webp" alt="Stack of folded knitwear held in arms" width="960" height="720" loading="lazy">
+    <div>
+      <p class="eyebrow">Garment care</p>
+      <h2>Delicate clothes, handled gently</h2>
+      <p>Knitwear, wool, and silk get fabric-specific treatment — mild detergents, low heat, and hand-finishing where it matters.</p>
+      <ul class="ticks">
+        <li>Sorted by colour and fabric before every wash</li>
+        <li>Stain pre-treatment included at no extra cost</li>
+        <li>Hand-checked quality before it leaves us</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" class="section">
+    <p class="eyebrow">How it works</p>
+    <h2>Three steps, that's it</h2>
+    <ol class="steps">
+      <li><strong>1. Book</strong><span>Pick a time below — we collect from your door.</span></li>
+      <li><strong>2. We clean</strong><span>Washed, dried, folded or pressed to your specs.</span></li>
+      <li><strong>3. Delivered</strong><span>Back at your door within 24 hours.</span></li>
+    </ol>
+  </section>
+
+  <section id="pricing" class="section split reverse">
+    <div>
+      <p class="eyebrow">Pricing</p>
+      <h2>Simple, upfront rates</h2>
+      <table class="prices">
+        <tr><th scope="row">Wash &amp; Fold</th><td>₹60 / kg</td></tr>
+        <tr><th scope="row">Dry Cleaning</th><td>₹120 / item</td></tr>
+        <tr><th scope="row">Iron &amp; Press</th><td>₹30 / item</td></tr>
+        <tr><th scope="row">Pickup &amp; delivery</th><td>Free</td></tr>
+      </table>
+      <p class="note">Minimum order ₹200. No hidden charges — the estimate in the booking form is what you pay.</p>
+    </div>
+  </section>
+
+  <section id="book" class="section">
+    <p class="eyebrow">Book a pickup</p>
+    <h2>Schedule in under a minute</h2>
+    <form id="booking-form" novalidate>
+      <label>Name <input name="name" required autocomplete="name"></label>
+      <label>Phone <input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>Service
+        <select name="service" id="service">
+          <option value="fold">Wash &amp; Fold — ₹60/kg</option>
+          <option value="dryclean">Dry Cleaning — ₹120/item</option>
+          <option value="iron">Iron &amp; Press — ₹30/item</option>
+        </select>
+      </label>
+      <label><span id="qty-label">Weight (kg)</span> <input name="qty" id="qty" type="number" min="1" value="5" inputmode="numeric"></label>
+      <label>Pickup date <input name="date" type="date" required></label>
+      <label class="wide">Address <input name="address" required autocomplete="street-address"></label>
+      <p class="estimate wide" aria-live="polite">Estimated total: <strong id="estimate">₹300</strong></p>
+      <button class="btn wide" type="submit">Confirm pickup</button>
+      <p class="form-msg wide" id="form-msg" role="status"></p>
+    </form>
+  </section>
+
+  <section class="cta">
+    <img src="assets/img/cta-shirts.webp" alt="" width="1920" height="1080" loading="lazy">
+    <div class="cta-text">
+      <h2>Your next load is 24 hours from done.</h2>
+      <a class="btn" href="#book">Book a pickup</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Aqua</strong> — Laundry &amp; dry cleaning · Open daily 8am–9pm · <a href="tel:+919876543210">+91 98765 43210</a></p>
+  <p>© <span id="year"></span> Aqua. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

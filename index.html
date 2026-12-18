@@ -45,7 +45,7 @@
       <ul class="hero-points">
         <li>Daily pickup slots, 7am&ndash;9pm</li>
         <li>Free pickup &amp; delivery</li>
-        <li>Gentle on every fabric</li>
+        <li>Men, women, children &amp; household items</li>
       </ul>
     </div>
     <figure class="hero-media">
@@ -77,7 +77,7 @@
         <p class="price">Shirt ₹30 &middot; Trousers ₹32</p>
       </article>
     </div>
-    <p class="note">Also available: Wash &amp; Steam Iron &middot; Eco Wash &middot; Premium Dry Clean (solvent) &middot; Polishing &middot; Saree Wash &amp; Polishing. Garments for men, women and children, household items, bags, shoes and sofa covers. Add-ons from ₹20: stain removal, moth proofing, antiseptic wash, fabric softener, extra-soiled wash.</p>
+    <p class="note">Also available: Wash &amp; Steam Iron &middot; Eco Wash &middot; Premium Dry Clean (solvent) &middot; Polishing &middot; Saree Wash &amp; Polishing. Garments for men, women and children, household items, bags, shoes and sofa chairs. Add-ons from ₹20: stain removal, moth proofing, antiseptic wash, fabric softener, extra-soiled wash.</p>
   </section>
 
   <section id="care" class="section split">
@@ -85,11 +85,11 @@
     <div>
       <p class="eyebrow">Garment care</p>
       <h2>Delicate clothes, handled gently</h2>
-      <p>Knitwear, wool, and silk get fabric-specific treatment — mild detergents, low heat, and hand-finishing where it matters.</p>
+      <p>Woolens are washed by weight. Silk, chiffon and heavy garments are dry cleaned per item, with steam press and saree polishing options.</p>
       <ul class="ticks">
-        <li>Sorted by colour and fabric before every wash</li>
-        <li>Stain removal available as a paid add-on</li>
-        <li>Hand-checked quality before it leaves us</li>
+        <li>Every order is sorted after pickup, then washed</li>
+        <li>Stain removal add-on — ₹30</li>
+        <li>Track your order from washing to delivery in the client portal</li>
       </ul>
     </div>
   </section>
@@ -117,7 +117,7 @@
         <tr><th scope="row">Premium Dry Clean (solvent) — from</th><td>₹220 / item</td></tr>
         <tr><th scope="row">Pickup &amp; delivery</th><td>Free</td></tr>
       </table>
-      <p class="note">Prices are the discounted rates shown in the FabriQ Aqua client portal (up to 25% off on select garments). Free pickup &amp; delivery on all orders — no minimum. The booking estimate is indicative; your final bill is confirmed on pickup.</p>
+      <p class="note">Prices are the discounted rates shown in the FabriQ Aqua client portal (up to 25% off on select garments). Free pickup &amp; delivery on all orders — no minimum.</p>
     </div>
   </section>
 
@@ -143,6 +143,15 @@
       </label>
       <label><span id="qty-label">Weight (kg)</span> <input name="qty" id="qty" type="number" min="1" value="5" inputmode="numeric"></label>
       <label>Pickup date <input name="date" type="date" required></label>
+      <label>Pickup slot
+        <select name="slot" id="slot" required>
+          <option value="7:00 AM – 10:00 AM">7:00 AM – 10:00 AM</option>
+          <option value="10:00 AM – 1:00 PM">10:00 AM – 1:00 PM</option>
+          <option value="1:00 PM – 4:00 PM">1:00 PM – 4:00 PM</option>
+          <option value="4:00 PM – 7:00 PM">4:00 PM – 7:00 PM</option>
+          <option value="7:00 PM – 9:00 PM">7:00 PM – 9:00 PM</option>
+        </select>
+      </label>
       <label class="wide">Address <input name="address" required autocomplete="street-address"></label>
       <p class="estimate wide" aria-live="polite">Estimated total: <strong id="estimate">₹385</strong></p>
       <button class="btn wide" type="submit">Confirm pickup</button>

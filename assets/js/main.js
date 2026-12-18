@@ -1,6 +1,6 @@
 // shortcut: no backend — bookings are saved in localStorage; wire the fetch to your API here when one exists.
-const PRICES = { fold: 60, dryclean: 120, iron: 30 };
-const UNITS = { fold: "Weight (kg)", dryclean: "Items", iron: "Items" };
+const PRICES = { fold: 77, washsteam: 117, dryclean: 59, steam: 30 }; // client-portal rates (discounted); dryclean/steam priced on a shirt
+const UNITS = { fold: "Weight (kg)", washsteam: "Weight (kg)", dryclean: "Items", steam: "Items" };
 
 const form = document.querySelector("#booking-form");
 const service = document.querySelector("#service");

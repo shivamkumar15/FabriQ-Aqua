@@ -168,6 +168,7 @@ h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); line-height: 1.2; margin-bottom: 1
 .book-contact { border-top: 1px solid rgb(201 174 126 / 0.45); padding-top: 1.1rem; margin-top: 1.4rem; }
 .book-contact a { color: var(--brass-light); font-size: 1.2rem; letter-spacing: .04em; text-decoration: none; border-bottom: 1px solid var(--brass-light); }
 .book-contact a:hover { color: #f3eee2; }
+.book-wa { border-top: 0; margin-top: .7rem; padding-top: 0; }
 form {
   display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem;
   background: var(--paper); border: 1px solid var(--line); border-radius: 6px;
@@ -206,6 +207,9 @@ footer strong { font-family: var(--serif); text-transform: uppercase; letter-spa
 footer a { color: var(--brass-light); text-decoration: none; border-bottom: 1px solid rgb(201 174 126 / 0.6); }
 footer a:hover { color: #f3eee2; }
 
+@media (max-width: 980px) {
+  .brand span { letter-spacing: .18em; font-size: 1rem; }
+}
 @media (max-width: 760px) {
   .hero, #care, .book-grid { grid-template-columns: 1fr; }
   #care { margin: 1rem .75rem 0; }
